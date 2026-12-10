@@ -18,8 +18,9 @@ docs/safety/
 │
 ├── 00_safety_overview.md        the layered model, what each layer guarantees, the GAPS
 ├── 01_collision_monitor.md      Nav2 collision_monitor: zones, approach behaviour, self-view caveat
-└── 02_limits_and_watchdog.md    velocity_smoother limits, firmware 200 ms watchdog,
+├── 02_limits_and_watchdog.md    velocity_smoother limits, firmware 200 ms watchdog,
                                  velocity floors + min_turn_omega, the battery ≥25 V rule
+└── 03_command_loss_and_stop_table.md  one table: per layer the timeout, what the base does, the value source
 ```
 
 ---
@@ -31,6 +32,7 @@ docs/safety/
 | **Understand the whole safety envelope + what it does NOT cover** | `00_safety_overview.md` |
 | **How the robot avoids/slows for obstacles reactively** | `01_collision_monitor.md` |
 | **What clamps velocity, the firmware watchdog, the pre-test rules** | `02_limits_and_watchdog.md` |
+| **What each layer does when commands stop, with the timeout and where the value comes from** | `03_command_loss_and_stop_table.md` |
 
 ---
 
